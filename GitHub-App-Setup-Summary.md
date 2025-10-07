@@ -1,5 +1,3 @@
-# GitHub App Setup Summary
-
 This file provides a quick reference for the GitHub App setup process detailed in [Section 3](./03.-Setup-GitHub-App-for-Releases.md).
 
 ## Quick Reference
