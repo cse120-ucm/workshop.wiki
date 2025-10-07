@@ -1,5 +1,3 @@
-# Understanding GitHub App for Branch Protection Bypass
-
 ## The Problem Without GitHub App
 
 ```
