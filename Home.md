@@ -2,51 +2,44 @@ Welcome to the CSE120 GitHub Workshop!
 
 This workshop will guide you through a complete software development workflow using GitHub, Python, FastAPI, and modern development tools.
 
-## Workshop Sections
+The workshop is divided into two parts:
 
-### Part 1: Repository Setup
-1. [Create a GitHub Repository from Template](./01.-Create-a-GitHub-Repository-from-Template)
-2. [Create Milestones and Issues](./02.-Create-Milestones-and-Issues)
-3. **[Setup GitHub App for Releases](./03.-Setup-GitHub-App-for-Releases)** ⚠️ **Critical: Complete before first PR merge**
+## [Part 1: Self-Paced Preparation](./Part-1-Home)
 
-### Part 2: Development Workflow
-4. [Setup Development Environment](./04.-Setup-Development-Environment)
-5. [Add Health Endpoint and Tests](./05.-Add-Health-Endpoint-and-Tests)
-6. [Setup CI and Docker](./06.-Setup-CI-and-Docker)
-7. [Create and Review Pull Request](./07.-Create-and-Review-Pull-Request)
+**To be completed individually before class.**
 
-### Part 3: Feature Implementation
-8. [Add NiceGUI Interface](./08.-Add-NiceGUI-Interface)
-9. [Implement Average Calculation](./09.-Implement-Average-Calculation)
-10. [Fix Input Validation Bug](./10.-Fix-Input-Validation-Bug)
+-   Prerequisites & git basics
+-   Repository setup & GitHub App configuration
+-   Setting up development environment
+-   Building the initial FastAPI app & UI
+-   Setting up CI/CD
+-   Creating your first Pull Request
 
-### Part 4: Deployment
-11. [Deploy to Render](./11.-Deploy-to-Render)
+## [Part 2: In-Class Collaboration](./Part-2-Home)
+
+**To be completed in teams during class.**
+
+-   Merging the initial work
+-   Team formation (Teams of 2 or 3)
+-   Parallel feature development
+-   Resolving merge conflicts
+-   Deploying to the cloud
+
+---
 
 ## What You'll Learn
 
-- Git branching and pull request workflow
-- Issue tracking and project management
-- Test-driven development (TDD)
-- Continuous Integration/Continuous Deployment (CI/CD)
-- Docker containerization
-- Web API development with FastAPI
-- UI development with NiceGUI
-- Cloud deployment
-
-## Prerequisites
-
-- GitHub account
-- Basic understanding of Python
-- Willingness to learn!
+-   Git branching and pull request workflow
+-   Issue tracking and project management
+-   Test-driven development (TDD)
+-   Continuous Integration/Continuous Deployment (CI/CD)
+-   Docker containerization
+-   Web API development with FastAPI
+-   UI development with NiceGUI
+-   Cloud deployment
+-   **Collaborative development and conflict resolution**
 
 ## Important Resources
 
-- 📋 [GitHub App Setup Summary](./GitHub-App-Setup-Summary) - Quick reference for GitHub App setup
-- 📊 [Understanding GitHub App Bypass](./Understanding-GitHub-App-Bypass) - Visual guide explaining why and how
-
-## Getting Started
-
-⚠️ **Critical:** Complete [Section 3: Setup GitHub App for Releases](./03.-Setup-GitHub-App-for-Releases) after creating your repository and before merging your first pull request!
-
-Let's get started! 🚀
+-   [CSE120 GitHub Organization](https://github.com/cse120-ucm)
+-   [GitHub Skills](https://github.com/skills)

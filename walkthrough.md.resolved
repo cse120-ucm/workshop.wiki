@@ -1,0 +1,39 @@
+# Workshop Split Walkthrough
+
+I have successfully split the workshop into two parts
+
+### Part 1: Self-Paced Preparation
+*Files 00-07*
+-   **[Part-1-Home.md](file:///Users/mpisman/Desktop/workshop.wiki/Part-1-Home.md)**: Landing page for Part 1.
+-   **[00.-Prerequisites-and-Git-Basics.md](file:///Users/mpisman/Desktop/workshop.wiki/00.-Prerequisites-and-Git-Basics.md)**: **[NEW]** Covers Git/GitHub basics using GitHub Skills.
+-   **[01.-Create-a-GitHub-Repository-from-Template.md](file:///Users/mpisman/Desktop/workshop.wiki/01.-Create-a-GitHub-Repository-from-Template.md)**: Updated to use Class Organization. **[UPDATED]** Refined based on TA feedback (visibility, labels, branch protection, self-merge workflow).
+-   **[02.-Create-Milestones-and-Issues.md](file:///Users/mpisman/Desktop/workshop.wiki/02.-Create-Milestones-and-Issues.md)**
+-   **[03.-Setup-Development-Environment.md](file:///Users/mpisman/Desktop/workshop.wiki/03.-Setup-Development-Environment.md)**: **[RENUMBERED]** (was 04). Removed "update template" section. Added `.gitignore` content. Added warning about `uv sync` and running server twice.
+-   **[04.-Add-Health-Endpoint-and-Tests.md](file:///Users/mpisman/Desktop/workshop.wiki/04.-Add-Health-Endpoint-and-Tests.md)**: **[RENUMBERED]** (was 05). Removed redundant `ruff check`.
+-   **[05.-Add-NiceGUI-Interface.md](file:///Users/mpisman/Desktop/workshop.wiki/05.-Add-NiceGUI-Interface.md)**: **[RENUMBERED]** (was 06).
+-   **[06.-Setup-CI-and-Docker.md](file:///Users/mpisman/Desktop/workshop.wiki/06.-Setup-CI-and-Docker.md)**: **[RENUMBERED]** (was 07). Fixed links and `release.yml` variable names (`app-id`, `private-key`).
+-   **[07.-Create-Pull-Request-Part1.md](file:///Users/mpisman/Desktop/workshop.wiki/07.-Create-Pull-Request-Part1.md)**: **[RENUMBERED & SPLIT]** (was 08). Ends after creating the PR.
+
+### Part 2: In-Class Collaboration
+*Files 08-10*
+-   **[Part-2-Home.md](file:///Users/mpisman/Desktop/workshop.wiki/Part-2-Home.md)**: Landing page for Part 2.
+-   **[08.-Merge-Pull-Request-Part2.md](file:///Users/mpisman/Desktop/workshop.wiki/08.-Merge-Pull-Request-Part2.md)**: **[NEW]** Covers merging the PR from Part 1 and verifying release.
+-   **[09.-Team-Feature-Development.md](file:///Users/mpisman/Desktop/workshop.wiki/09.-Team-Feature-Development.md)**: **[NEW]** Router page for choosing your team size.
+    -   **[09a.-Team-of-2-Guide.md](file:///Users/mpisman/Desktop/workshop.wiki/09a.-Team-of-2-Guide.md)**: **[NEW]** Guide for parallel development (Average + Reset Button), conflict resolution, and bug fixing.
+    -   **[09b.-Team-of-3-Guide.md](file:///Users/mpisman/Desktop/workshop.wiki/09b.-Team-of-3-Guide.md)**: **[NEW]** Guide for 3 members (Average + Reset + Dark Mode) and multi-way conflict resolution.
+-   **[10.-Deploy-to-Render.md](file:///Users/mpisman/Desktop/workshop.wiki/10.-Deploy-to-Render.md)**: **[RENUMBERED]** (was 11).
+
+## Deleted Files
+-   [03.-Setup-GitHub-App-for-Releases.md](file:///Users/mpisman/Desktop/workshop.wiki/03.-Setup-GitHub-App-for-Releases.md)
+-   [08.-Create-and-Review-Pull-Request.md](file:///Users/mpisman/Desktop/workshop.wiki/08.-Create-and-Review-Pull-Request.md) (Split into 07/08)
+-   [09.-Implement-Average-Calculation.md](file:///Users/mpisman/Desktop/workshop.wiki/09.-Implement-Average-Calculation.md) (Replaced by Team Guides)
+-   [10.-Bug-Discovery-and-Resolution-Workflow.md](file:///Users/mpisman/Desktop/workshop.wiki/10.-Bug-Discovery-and-Resolution-Workflow.md) (Replaced by Team Guides)
+-   [11.-Deploy-to-Render.md](file:///Users/mpisman/Desktop/workshop.wiki/11.-Deploy-to-Render.md) (Renamed to 10)
+
+## 
+I have incorporated your feedback into Step 1: Create Repository.
+-   1.1: Clarified private visibility, unchecking "Include all branches", and skipping partner addition for now.
+-   1.1: Added specific steps for enabling features and configuring Branch Protection.
+-   1.2: Added specific color codes for Labels.
+-   1.3/1.4: Clarified Issue and README creation.
+-   1.5: detailed the "Self-Merge" workflow using the admin bypass, since students won't have partners yet.
