@@ -16,9 +16,7 @@ The workshop is divided into two parts:
 -   Cloud deployment
 -   **Collaborative development and conflict resolution**
 
----
-
-# Part 1: Self-Paced Preparation
+## Part 1: Self-Paced Preparation
 
 **To be completed individually before class.**
 
@@ -26,7 +24,7 @@ Welcome to the first part of the CSE120 GitHub Workshop!
 
 This section is designed to be completed **individually** and **before coming to the workshop class**. By finishing these steps, you will set up your development environment, create your repository, and implement the initial project structure.
 
-## Overview
+### Overview
 
 In Part 1, you will:
 
@@ -39,47 +37,19 @@ In Part 1, you will:
 7.  **[Setup CI and Docker](./06.-Setup-CI-and-Docker)**: Automate testing and containerization.
 8.  **[Create Pull Request](./07.-Create-Pull-Request-Part1)**: Submit your work for review.
 
-## Goal
+### Goal
 
 By the end of Part 1, you will have a Pull Request (PR) open in your repository that contains a basic FastAPI application with a health endpoint, tests, CI/CD, Docker support, and a NiceGUI interface. This PR will be ready for review and merging in Part 2.
 
-## Getting Started
+### Getting Started
 
 Start with **[Section 0: Prerequisites and Git Basics](./00.-Prerequisites-and-Git-Basics)**.
 
 Good luck! 🚀
 
----
+## Part 2: In-Class Collaboration
 
-# Part 2: In-Class Collaboration
-
-**To be completed in teams during class.**
-
-Welcome to the second part of the CSE120 GitHub Workshop!
-
-This section is designed to be completed **during the workshop class** in teams of 2 or 3 students.
-
-## Overview
-
-In Part 2, you will:
-
-1.  **[Merge Pull Request](./08.-Merge-Pull-Request-Part2)**: Merge the work you did in Part 1.
-2.  **[Team Feature Development](./09.-Team-Feature-Development)**: Split into teams to develop new features in parallel.
-    -   You will learn about collaborative workflows.
-    -   You will encounter and resolve merge conflicts.
-    -   You will practice code review.
-3.  **[Deploy to Render](./10.-Deploy-to-Render)**: Deploy your final application to the cloud.
-
-## Prerequisites
-
--   Completion of Part 1 (You should have an open Pull Request ready to merge).
--   A team of 2 or 3 students.
-
-## Getting Started
-
-Start with **[Step 8: Merge Pull Request](./08.-Merge-Pull-Request-Part2)**.
-
----
+**To be completed in teams during week 5 lecture.**
 
 ## Important Resources
 
