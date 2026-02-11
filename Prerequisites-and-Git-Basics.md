@@ -1,12 +1,16 @@
-# 0. Prerequisites and Git Basics
+# Prerequisites and Git Basics
 
 Before starting the workshop, let's make sure you have the necessary tools and a basic understanding of Git and GitHub.
 
 ## Prerequisites
 
 1.  **GitHub Account**: You should already have one for CSE120. If not, [create one here](https://github.com/join).
-2.  **UC Merced Email**: Ensure you use your UC Merced email to sign up for GitHub, so you can be added to the class organization.
-3.  **Join the CSE120 GitHub Organization**: Check your email for an invitation to join the organization and accept it.
+2.  **GitHub Student Developer Pack (Highly Recommended)**: Sign up for the [GitHub Student Developer Pack](https://education.github.com/pack).
+    -   **Why?** This gives you **GitHub Pro** for free while you are a student.
+    -   **Benefits**: Pro provides significantly increased quotas for **GitHub Codespaces** (cloud development environments) and **GitHub Actions** (CI/CD minutes).
+    -   *Note: While the Free tier is sufficient for this workshop, GitHub Pro is highly recommended for your semester-long team project to ensure you don't run out of build minutes or storage.*
+3.  **UC Merced Email**: Ensure you use your UC Merced email to sign up for GitHub, so you can be added to the class organization.
+4.  **Join the CSE120 GitHub Organization**: Check your email for an invitation to join the organization and accept it.
 4.  **Git Installed**: Ensure Git is installed on your computer.
     -   Type `git --version` in your terminal to check.
     -   If not installed, download it from [git-scm.com](https://git-scm.com/downloads).
