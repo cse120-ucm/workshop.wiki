@@ -43,7 +43,7 @@ By the end of Part 1, you will have a Pull Request (PR) open in your repository 
 
 ### Getting Started
 
-Start with **[Section 0: Prerequisites and Git Basics](./Prerequisites-and-Git-Basics)**.
+Start with **[Prerequisites and Git Basics](./Prerequisites-and-Git-Basics)**.
 
 Good luck! 🚀
 
