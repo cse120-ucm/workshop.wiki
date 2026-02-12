@@ -32,7 +32,7 @@ This section is designed to be completed **individually** and **before coming to
 
 In Part 1, you will:
 
-1.  **[Prerequisites and Git Basics](./Prerequisites-and-Git-Basics)**: Ensure you have the necessary tools and understanding of Git.
+1.  **[Prerequisites and Git Basics](./00.-Prerequisites-and-Git-Basics)**: Ensure you have the necessary tools and understanding of Git.
 2.  **[Create Repository](./01.-Create-a-GitHub-Repository-from-Template)**: Set up your project repository within the class organization.
 3.  **[Create Milestones and Issues](./02.-Create-Milestones-and-Issues)**: Plan your work using GitHub's project management tools.
 4.  **[Setup Development Environment](./03.-Setup-Development-Environment)**: Configure your local machine or Codespace.
@@ -47,7 +47,7 @@ By the end of Part 1, you will have a Pull Request (PR) open in your repository 
 
 #### Getting Started
 
-Start with **[Prerequisites and Git Basics](./Prerequisites-and-Git-Basics)**.
+Start with **[Prerequisites and Git Basics](./00.-Prerequisites-and-Git-Basics)**.
 
 Good luck! 🚀
 
