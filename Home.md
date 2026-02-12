@@ -4,9 +4,7 @@ Welcome to the CSE120 GitHub Workshop!
 
 *This workshop will guide you through a complete software development workflow using GitHub, Python, FastAPI, and modern development tools.*
 
-### The workshop is divided into two parts:
-
-## What You'll Learn
+### What You'll Learn
 
 -   Git branching and pull request workflow
 -   Issue tracking and project management
@@ -18,7 +16,11 @@ Welcome to the CSE120 GitHub Workshop!
 -   Cloud deployment
 -   **Collaborative development and conflict resolution**
 
-## Part 1: Self-Paced Preparation
+---
+
+***The workshop is divided into two parts:***
+
+### Part 1: Self-Paced Preparation
 
 **To be completed individually before class.**
 
@@ -26,7 +28,7 @@ Welcome to the first part of the CSE120 GitHub Workshop!
 
 This section is designed to be completed **individually** and **before coming to the workshop class**. By finishing these steps, you will set up your development environment, create your repository, and implement the initial project structure.
 
-### Overview
+#### Overview
 
 In Part 1, you will:
 
@@ -39,17 +41,17 @@ In Part 1, you will:
 7.  **[Setup CI and Docker](./06.-Setup-CI-and-Docker)**: Automate testing and containerization.
 8.  **[Create Pull Request](./07.-Create-Pull-Request-Part1)**: Submit your work for review.
 
-### Goal
+#### Goal
 
 By the end of Part 1, you will have a Pull Request (PR) open in your repository that contains a basic FastAPI application with a health endpoint, tests, CI/CD, Docker support, and a NiceGUI interface. This PR will be ready for review and merging in Part 2.
 
-### Getting Started
+#### Getting Started
 
 Start with **[Prerequisites and Git Basics](./Prerequisites-and-Git-Basics)**.
 
 Good luck! 🚀
 
-## Part 2: In-Class Collaboration
+### Part 2: In-Class Collaboration
 
 **To be completed in teams during week 5 lecture.**
 
