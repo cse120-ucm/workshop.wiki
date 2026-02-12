@@ -1,8 +1,10 @@
+<h3 align="center">
 Welcome to the CSE120 GitHub Workshop!
+</h3>
 
-This workshop will guide you through a complete software development workflow using GitHub, Python, FastAPI, and modern development tools.
+*This workshop will guide you through a complete software development workflow using GitHub, Python, FastAPI, and modern development tools.*
 
-The workshop is divided into two parts:
+### The workshop is divided into two parts:
 
 ## What You'll Learn
 
