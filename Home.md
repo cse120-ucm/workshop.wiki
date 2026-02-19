@@ -55,6 +55,21 @@ Good luck! 🚀
 
 **To be completed in teams during week 5 lecture.**
 
+#### Overview
+
+In Part 2, you will:
+
+1.  **[Merge Pull Request](./08.-Merge-Pull-Request)**: Merge the work you did in Part 1.
+2.  **[Team Feature Development](./09.-Team-Feature-Development)**: Split into teams to develop new features in parallel.
+    -   You will learn about collaborative workflows.
+    -   You will encounter and resolve merge conflicts.
+    -   You will practice code review.
+3.  **[Deploy to Render](./10.-Deploy-to-Render)**: Deploy your final application to the cloud.
+
+#### Getting Started
+
+Start with **[Step 8: Merge Pull Request](./08.-Merge-Pull-Request)**.
+
 ## Important Resources
 
 -   [CSE120 GitHub Organization](https://github.com/cse120-ucm)
