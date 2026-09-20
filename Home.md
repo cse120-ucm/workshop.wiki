@@ -39,7 +39,7 @@ In Part 1, you will:
 5.  **[Add Health Endpoint](./04.-Add-Health-Endpoint-and-Tests)**: Create your first API endpoint.
 6.  **[Add NiceGUI Interface](./05.-Add-NiceGUI-Interface)**: implement the UI shell for your application.
 7.  **[Setup CI and Docker](./06.-Setup-CI-and-Docker)**: Automate testing and containerization.
-8.  **[Create Pull Request](./07.-Create-Pull-Request-Part1)**: Submit your work for review.
+8.  **[Create Pull Request](./07.-Create-Pull-Request)**: Submit your work for review.
 
 #### Goal
 
